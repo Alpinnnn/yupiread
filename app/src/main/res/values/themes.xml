@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for Compose with AppCompat support -->
+    <!-- Using AppCompat theme is required for AppCompatDelegate.setApplicationLocales() -->
+    <style name="Theme.Yupiread" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Transparent status bar for edge-to-edge -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

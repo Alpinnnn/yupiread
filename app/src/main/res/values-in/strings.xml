@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Yupiread</string>
+    
+    <!-- Navigation -->
+    <string name="nav_dashboard">Beranda</string>
+    <string name="nav_gallery">Galeri</string>
+    <string name="nav_books">Buku</string>
+    <string name="nav_profile">Profil</string>
+    
+    <!-- Dashboard Screen -->
+    <string name="dashboard_title">Beranda</string>
+    <string name="dashboard_good_morning">Selamat Pagi</string>
+    <string name="dashboard_welcome">Selamat datang kembali di Yupiread</string>
+    <string name="dashboard_your_library">Perpustakaan Anda</string>
+    <string name="dashboard_photos">Foto</string>
+    <string name="dashboard_ebooks">Ebook</string>
+    <string name="dashboard_completed">Selesai</string>
+    <string name="dashboard_streak">Beruntun</string>
+    <string name="dashboard_days">hari</string>
+    <string name="dashboard_reading_time">Waktu Membaca</string>
+    <string name="dashboard_keep_up">Pertahankan kerja bagusmu!</string>
+    <string name="dashboard_continue_reading">Lanjutkan Membaca</string>
+    <string name="dashboard_see_all">Lihat Semua</string>
+    <string name="dashboard_complete">selesai</string>
+    <string name="dashboard_quick_actions">Aksi Cepat</string>
+    <string name="dashboard_add_photo">Tambah Foto</string>
+    <string name="dashboard_add_book">Tambah Buku</string>
+    <string name="dashboard_min">mnt</string>
+    
+    <!-- Gallery Screen -->
+    <string name="gallery_title">Galeri</string>
+    <string name="gallery_search">Cari</string>
+    <string name="gallery_filter">Filter</string>
+    <string name="gallery_all">Semua</string>
+    <string name="gallery_favorites">Favorit</string>
+    <string name="gallery_recent">Terbaru</string>
+    <string name="gallery_no_photos">Belum ada foto</string>
+    <string name="gallery_add_photo">Pindai Dokumen</string>
+    <string name="gallery_add_photo_desc">Tambah foto baru ke galeri</string>
+    <string name="gallery_scanning">Memindai dokumen…</string>
+    <string name="gallery_save_success">Foto berhasil disimpan</string>
+    <string name="gallery_save_error">Gagal menyimpan foto</string>
+    <string name="gallery_scan_error">Gagal memindai dokumen</string>
+    <string name="gallery_device_not_supported">Pemindaian dokumen tidak didukung pada perangkat ini</string>
+    
+    <!-- Ebook Screen -->
+    <string name="ebook_title">Buku Saya</string>
+    <string name="ebook_search">Cari</string>
+    <string name="ebook_sort">Urutkan</string>
+    <string name="ebook_total">Total</string>
+    <string name="ebook_reading">Dibaca</string>
+    <string name="ebook_completed">Selesai</string>
+    <string name="ebook_continue_reading">Lanjutkan Membaca</string>
+    <string name="ebook_to_read">Akan Dibaca</string>
+    <string name="ebook_not_started">Belum dimulai</string>
+    <string name="ebook_page_of">Halaman %1$d dari %2$d</string>
+    <string name="ebook_add_desc">Tambah Ebook</string>
+    
+    <!-- Profile Screen -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_edit">Ubah</string>
+    <string name="profile_premium_member">Anggota Premium</string>
+    <string name="profile_daily_goal">Target Membaca Harian</string>
+    <string name="profile_minutes_per_day">%d menit per hari</string>
+    <string name="profile_this_month">Bulan Ini</string>
+    <string name="profile_books_read">Buku Dibaca</string>
+    <string name="profile_reading_time">Waktu Membaca</string>
+    <string name="profile_pages_read">Halaman Dibaca</string>
+    <string name="profile_current_streak">Beruntun Saat Ini</string>
+    <string name="profile_settings">Pengaturan</string>
+    <string name="profile_notifications">Notifikasi</string>
+    <string name="profile_reading_preferences">Preferensi Membaca</string>
+    <string name="profile_storage_backup">Penyimpanan &amp; Cadangan</string>
+    <string name="profile_privacy_security">Privasi &amp; Keamanan</string>
+    <string name="profile_about">Tentang</string>
+    <string name="profile_help_support">Bantuan &amp; Dukungan</string>
+    <string name="profile_terms_service">Syarat Layanan</string>
+    <string name="profile_privacy_policy">Kebijakan Privasi</string>
+    <string name="profile_version">Versi</string>
+    <string name="profile_sign_out">Keluar</string>
+    <string name="profile_set_goal_title">Atur Target Membaca</string>
+    <string name="profile_set_goal_message">Pilih target membaca harian Anda dalam menit:</string>
+    <string name="profile_minutes">menit</string>
+    <string name="profile_save">Simpan</string>
+    <string name="profile_cancel">Batal</string>
+    
+    <!-- Language Settings -->
+    <string name="language_title">Bahasa</string>
+    <string name="language_english">Inggris</string>
+    <string name="language_indonesian">Indonesia</string>
+    <string name="language_change">Ubah Bahasa</string>
+    <string name="language_current">Bahasa Saat Ini</string>
+    
+    <!-- Theme Settings -->
+    <string name="theme_title">Tema</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="theme_system">Bawaan Sistem</string>
+    
+    <!-- Common -->
+    <string name="back">Kembali</string>
+    <string name="search_hint">Cari…</string>
+    <string name="clear_search">Hapus pencarian</string>
+    <string name="add">Tambah</string>
+    <string name="delete">Hapus</string>
+    <string name="edit">Ubah</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="confirm">Konfirmasi</string>
+    <string name="ok">OK</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="loading">Memuat…</string>
+    <string name="error">Kesalahan</string>
+    <string name="success">Berhasil</string>
+    
+    <!-- Accessibility -->
+    <string name="cd_profile">Profil</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_search">Cari</string>
+    <string name="cd_filter">Filter</string>
+    <string name="cd_sort">Urutkan</string>
+    <string name="cd_favorite">Tambah ke favorit</string>
+    <string name="cd_unfavorite">Hapus dari favorit</string>
+    <string name="cd_menu">Opsi lainnya</string>
+</resources>
